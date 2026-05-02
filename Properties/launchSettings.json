@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "portmap (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "portmap (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

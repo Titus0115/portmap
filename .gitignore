@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# 编译输出
+x64/
+x86/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+# NuGet
+packages/
+*.nupkg
+
+# 临时文件
+*.swp
+*.swo
+*~
+*.tmp
+*.log
